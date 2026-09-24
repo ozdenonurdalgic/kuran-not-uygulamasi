@@ -1,0 +1,11 @@
+{
+  "son_grup": 22,
+  "son_ayet": 185,
+  "gorunum": "ayet",
+  "not_paneli_acik": true,
+  "kapali_kaynaklar": ["tr golpinarli", "tr yazir"],
+  "kaynak_sirasi": ["tr ates", "tr bulac", "tr diyanet", "tr yazir", "Arapça", "tr golpinarli", "tr ozturk", "tr transliteration", "tr vakfi", "tr yildirim", "tr yuksel"],
+  "secili_kaynaklar": ["tr ozturk", "tr diyanet"],
+  "yazi_yuzde": 105,
+  "tema": "sepya"
+}

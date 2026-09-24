@@ -1,0 +1,9 @@
+{
+  "son_grup": 1,
+  "son_ayet": 5,
+  "gorunum": "ruku",
+  "kaynak_sirasi": ["Arapça", "tr ates", "tr bulac", "tr diyanet", "tr golpinarli", "tr ozturk", "tr transliteration", "tr vakfi", "tr yazir", "tr yildirim", "tr yuksel"],
+  "secili_kaynaklar": ["Arapça", "tr ates", "tr bulac", "tr diyanet", "tr golpinarli", "tr ozturk", "tr transliteration", "tr vakfi", "tr yazir", "tr yildirim", "tr yuksel"],
+  "yazi_yuzde": 100,
+  "tema": "zeytin"
+}

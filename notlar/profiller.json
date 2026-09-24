@@ -1,0 +1,15 @@
+{
+  "aktif": "onur",
+  "profiller": [
+    {
+      "id": "test",
+      "ad": "test",
+      "olusturma": "2026-09-02"
+    },
+    {
+      "id": "onur",
+      "ad": "Onur",
+      "olusturma": "2026-09-03"
+    }
+  ]
+}
